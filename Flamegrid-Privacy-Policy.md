@@ -22,7 +22,7 @@ All game data (such as progress, settings, and scores) is stored locally on your
 
 ## Third-Party Services
 
-While our app itself does not collect data, we use certain third-party services that may collect information. These are:
+While our app code itself does not collect data, we use certain third-party services that may collect information. These are:
 
 ### Google Play Services
 
